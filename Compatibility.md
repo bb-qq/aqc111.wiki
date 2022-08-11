@@ -30,10 +30,11 @@ If you visited here from some external forums, please share URLs of them. I will
 
 # Compatibility table
 
-* Older models or models that come with less memory seem to have stability/performance issues of the USB Host controller or kernel driver.
+* Older models or models that come with less memory seem to have stability/performance issues with the USB Host controller or kernel driver.
   * However, since hardware seems to have individual differences, it is difficult to say whether drivers will work on your hardware or not.
+* Recently released drivers apply stability enhancement settings by default. Some of the old reports of non-working/unstable may include cases that are not an issue now.
 * If you find the same configuration as yours in this table and want further information, click the "Status" and ask the author of its report.
-* [The compatibility table of the r8152 driver](https://github.com/bb-qq/r8152/wiki/Compatibility) is helpful in determining platform stability trends.
+* [The compatibility table of the r8152 driver](https://github.com/bb-qq/r8152/wiki/Compatibility) is also helpful in determining platform stability trends.
 
 | DS model               | product                                         | Status report             | Note |
 |:-----------------------|:------------------------------------------------|:--------------------------|:------------------------|
